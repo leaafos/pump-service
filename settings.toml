@@ -28,4 +28,3 @@ RATE_LIMIT = "10/minute"
 # Une dose de 10U d'un coup est déjà très élevée pour un bolus correction
 MAX_DOSE = 10.0
 
-PUMP_SERVICE_URL = "https://pump-service-1063126162313.europe-west1.run.app"
